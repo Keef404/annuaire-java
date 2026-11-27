@@ -2,7 +2,11 @@
 
 Exercice de programmation orientée objet : un annuaire qui associe à chaque personne une liste de numéros.
 
-> **English summary.** Object-oriented Java exercise: a phone directory built around two interfaces, `HashMap` and `ArrayList` implementations, and proper `equals` / `hashCode`.
+> **English summary.** Object-oriented Java group exercise, with a strong personal contribution: a phone directory built around two interfaces, `HashMap` and `ArrayList` implementations, and proper `equals` / `hashCode`.
+
+## Équipe et rôle
+
+Projet de groupe, avec une forte contribution de ma part.
 
 ## Contexte
 
@@ -32,7 +36,7 @@ java -cp out TestAnnuaire
 
 ## Droits
 
-Aucune licence n'est accordée.
+Projet réalisé en équipe dans le cadre d'une formation, publié avec l'accord des coéquipiers. Aucune licence n'est accordée : les droits restent à ses auteurs. Pour toute réutilisation, contactez-les.
 
 ## Contact
 
